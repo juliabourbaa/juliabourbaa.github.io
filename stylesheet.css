@@ -1,3 +1,12 @@
+@font-face {
+  font-family: "arial-mt-pro";
+  src: url("./fonts/arial-mt-pro.otf");
+}
+
+html {
+  font-family: "arial-mt-pro", serif;
+}
+
 .erica-one-regular {
   font-family: "Erica One", sans-serif;
   font-weight: 400;
@@ -11,10 +20,18 @@
   font-style: normal;
 }
 
+.dark-red {
+  color: #c00;
+}
+
 .red {
   color: #f23005;
 }
 
 .orange {
   color: #f39005;
+}
+
+.uppercase {
+  text-transform: uppercase;
 }
