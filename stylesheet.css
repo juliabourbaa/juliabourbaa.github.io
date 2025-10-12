@@ -24,7 +24,7 @@ html {
   color: #c00;
 }
 
-.red {
+.bright-orange {
   color: #f23005;
 }
 
@@ -41,4 +41,17 @@ header > * {
   flex-direction: row;
   justify-content: center;
   gap: 30px;
+}
+
+#introduction {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#competences > section > ul {
+  list-style: none;
+}
+
+#experiences {
+  background-color: #ede9e0;
 }
