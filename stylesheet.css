@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "arial-mt-pro";
+  src: url("./fonts/arial-mt-pro.otf");
+}
+
+html {
+  font-family: "arial-mt-pro", serif;
+}
+
+.erica-one-regular {
+  font-family: "Erica One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 60px;
+}
+
+.chau-philomene-one-regular {
+  font-family: "Chau Philomene One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.dark-red {
+  color: #c00;
+}
+
+.bright-orange {
+  color: #f23005;
+}
+
+.orange {
+  color: #f39005;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+header > * {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+}
+
+#introduction {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#competences > section > ul {
+  list-style: none;
+}
+
+#experiences {
+  background-color: #ede9e0;
+}
